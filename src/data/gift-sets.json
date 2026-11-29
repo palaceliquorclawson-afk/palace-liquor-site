@@ -1,5 +1,6 @@
 {
   "categories": [
+    "Holiday Bundles",
     "Tequila",
     "Bourbon",
     "Irish Whiskey",
@@ -17,6 +18,233 @@
     "Ready-to-Go Cocktails"
   ],
   "items": [
+    {
+      "category": "Holiday Bundles",
+      "name": "Midnight Toast",
+      "tagline": "Champagne and ice for the countdown",
+      "size": null,
+      "abv": null,
+      "price": "$69.99",
+      "price_number": "69.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $3.99"
+      ],
+      "includes": [
+        "Veuve Clicquot Brut Champagne, 750 mL (gift box)",
+        "Ice, 7 lb bag"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-midnight-toast.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "Veuve Clicquot Brut Champagne gift box and a 7 lb bag of ice"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Mimosa Kit",
+      "tagline": "Bubbles and OJ for brunch",
+      "size": null,
+      "abv": null,
+      "price": "$19.99",
+      "price_number": "19.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $0.99"
+      ],
+      "includes": [
+        "Korbel Brut California Champagne, 750 mL",
+        "Simply Orange juice, 46 oz"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-mimosa-kit.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "Korbel Brut California Champagne and Simply Orange juice"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Prosecco Party",
+      "tagline": "Pour-and-go Prosecco with cups",
+      "size": null,
+      "abv": null,
+      "price": "$23.99",
+      "price_number": "23.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $0.99"
+      ],
+      "includes": [
+        "La Marca Prosecco, 750 mL",
+        "Solo Squared cups, 20 ct"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-prosecco-party.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "La Marca Prosecco bottle and a 20-count pack of Solo cups"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Bloody Mary Kit",
+      "tagline": "Everything for a brunch Bloody Mary",
+      "size": null,
+      "abv": null,
+      "price": "$29.99",
+      "price_number": "29.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $4.99"
+      ],
+      "includes": [
+        "Absolut Vodka, 750 mL",
+        "McClure's Bloody Mary Mixer, 32 oz"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-bloody-mary-kit.jpg",
+      "image_width": 960,
+      "image_height": 1040,
+      "alt": "Absolut Vodka and a jar of McClure's Bloody Mary Mixer"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Espresso Martini Kit",
+      "tagline": "Shake, strain, done",
+      "size": null,
+      "abv": null,
+      "price": "$29.99",
+      "price_number": "29.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $1.96"
+      ],
+      "includes": [
+        "Ketel One Vodka, 750 mL",
+        "Fever-Tree Espresso Martini Mix, 500 mL"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-espresso-martini-kit.jpg",
+      "image_width": 900,
+      "image_height": 1200,
+      "alt": "Ketel One Vodka and Fever-Tree Espresso Martini Mix"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "White Russian Kit",
+      "tagline": "Coffee liqueur, vodka and cream",
+      "size": null,
+      "abv": null,
+      "price": "$49.99",
+      "price_number": "49.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $11.99"
+      ],
+      "includes": [
+        "Kahlúa Coffee Liqueur, 750 mL",
+        "Tito's Handmade Vodka, 750 mL",
+        "Half & half, 1 pint"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-white-russian-kit.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "Kahlua coffee liqueur, a pint of half and half and Tito's Handmade Vodka"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Tito's Party Pack",
+      "tagline": "Vodka, mixers, ice and cups for a crowd",
+      "size": null,
+      "abv": null,
+      "price": "$54.99",
+      "price_number": "54.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $9.96"
+      ],
+      "includes": [
+        "Tito's Handmade Vodka, 1.75 L",
+        "Sprite, 2 L",
+        "Ocean Spray Cranberry, 64 oz",
+        "Ice, 7 lb bag",
+        "Solo Squared cups, 20 ct"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-tito-s-party-pack.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "Tito's Handmade Vodka with Sprite, Ocean Spray Cranberry, a bag of ice and Solo cups"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Margarita Night",
+      "tagline": "Tequila plus ready-made margaritas",
+      "size": null,
+      "abv": null,
+      "price": "$39.99",
+      "price_number": "39.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $14.98"
+      ],
+      "includes": [
+        "Jose Cuervo Especial Silver Tequila, 750 mL",
+        "Jose Cuervo Authentic Classic Margarita, 1.75 L",
+        "Ice, 7 lb bag"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-margarita-night.jpg",
+      "image_width": 960,
+      "image_height": 1050,
+      "alt": "Jose Cuervo Especial Silver tequila, Jose Cuervo Classic Margarita and a bag of ice"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Crown & Coke",
+      "tagline": "The classic, ready to pour",
+      "size": null,
+      "abv": null,
+      "price": "$34.99",
+      "price_number": "34.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $7.98"
+      ],
+      "includes": [
+        "Crown Royal Fine De Luxe, 750 mL (gift box)",
+        "Coca-Cola, 2 L",
+        "Ice, 7 lb bag"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-crown-coke.jpg",
+      "image_width": 960,
+      "image_height": 1039,
+      "alt": "Crown Royal Fine De Luxe gift box, Coca-Cola 2 liter and a bag of ice"
+    },
+    {
+      "category": "Holiday Bundles",
+      "name": "Hennessy & Ginger",
+      "tagline": "Cognac and ginger ale on ice",
+      "size": null,
+      "abv": null,
+      "price": "$44.99",
+      "price_number": "44.99",
+      "badges": [
+        "Holiday bundle",
+        "Save $8.48"
+      ],
+      "includes": [
+        "Hennessy Very Special Cognac, 750 mL",
+        "Canada Dry Ginger Ale, 2 L",
+        "Ice, 7 lb bag"
+      ],
+      "includes_label": "In the bundle",
+      "image": "images/bundle-hennessy-ginger.jpg",
+      "image_width": 900,
+      "image_height": 1200,
+      "alt": "Hennessy Very Special cognac, Canada Dry Ginger Ale 2 liter and a bag of ice"
+    },
     {
       "category": "Tequila",
       "name": "Tequila Ocho Reposado",
