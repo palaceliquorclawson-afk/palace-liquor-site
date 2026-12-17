@@ -394,6 +394,26 @@
       "alt": "Elijah Craig Small Batch gift set"
     },
     {
+      "category": "Bourbon",
+      "name": "Maker's Mark",
+      "tagline": "Kentucky straight bourbon whisky gift set with two rocks glasses",
+      "size": "750 mL",
+      "abv": "45%",
+      "price": "$27.99",
+      "price_number": "27.99",
+      "badges": [],
+      "includes": [
+        "Maker's Mark Kentucky Straight Bourbon Whisky, 750 mL",
+        "Two Maker's Mark rocks glasses, 100% recycled glass",
+        "Star Hill Farm holiday gift box"
+      ],
+      "includes_label": "What's included",
+      "image": "images/bourbon-makers-mark-rocks-glasses.jpg",
+      "image_width": 960,
+      "image_height": 1200,
+      "alt": "Maker's Mark bourbon holiday gift box with two rocks glasses"
+    },
+    {
       "category": "Irish Whiskey",
       "name": "Jameson",
       "tagline": "Refreshingly smooth, with 2 highball glasses",
