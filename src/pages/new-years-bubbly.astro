@@ -1,0 +1,66 @@
+---
+/**
+ * New Year's Bubbly Picks: a simple photo-and-price grid.
+ * Bottles, notes and prices: src/data/new-year-bubbly.json. Photos: src/assets/bubbly/.
+ * To take the page down after the holiday, remove its line from src/lib/nav.ts and delete this file.
+ */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import { site, telHref, directionsUrl } from '../site.config';
+import data from '../data/new-year-bubbly.json';
+
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/bubbly/*.{jpg,jpeg,png,webp}', { eager: true });
+const photos = new Map(Object.entries(files).map(([path, mod]) => [path.split('/').pop()!, mod.default]));
+const items = data.items.map((item) => ({ ...item, photo: photos.get(item.image) }));
+---
+<BaseLayout
+  title="New Year's Bubbly Picks | Palace Liquor Clawson, MI"
+  description="Champagne, Prosecco, Cava and sparkling wine for New Year's Eve at Palace Liquor in Clawson, MI, from $7.99 to Moët & Chandon and Veuve Clicquot."
+>
+  <section class="bg-burgundy py-12 text-cream sm:py-16">
+    <div class="container-x">
+      <h1 class="text-h1">New Year's Bubbly Picks</h1>
+      <p class="mt-5 max-w-2xl text-lg text-cream/90 sm:text-xl">
+        Pop, pour, ring in the New Year. Our best bubbles for celebrating, from $7.99.
+      </p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href={telHref} class="btn btn-gold"><Icon name="phone" class="h-5 w-5" /> Call {site.phone}</a>
+        <a href={directionsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+          <Icon name="pin" class="h-5 w-5" /> Get Directions<span class="sr-only"> (opens in a new tab)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14" aria-label="New Year's bottles and prices">
+    <div class="container-x">
+      <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+        {items.map((item, i) => (
+          <li class="card flex flex-col overflow-hidden">
+            <div class="relative aspect-[3/4] bg-[#efe3d0]">
+              {item.photo && (
+                <Image
+                  src={item.photo}
+                  alt={item.alt}
+                  widths={[240, 360, 480, 720]}
+                  sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+                  loading={i < 4 ? 'eager' : 'lazy'}
+                  class="absolute inset-0 h-full w-full object-contain"
+                />
+              )}
+            </div>
+            <div class="flex flex-1 flex-col p-4">
+              <h2 class="text-lg leading-snug">{item.name}</h2>
+              <p class="mt-1 text-sm text-muted">{item.note}</p>
+              <p class="mt-auto pt-4 font-display text-2xl font-bold text-burgundy">{item.price}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-8 text-lg text-muted">Prices and quantities while supplies last. Call <a href={telHref} class="font-semibold text-burgundy underline">{site.phone}</a> or stop in.</p>
+      <p class="mt-2 font-semibold">Must be 21+ with valid ID.</p>
+    </div>
+  </section>
+</BaseLayout>

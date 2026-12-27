@@ -16,7 +16,7 @@ const hasDoorDash = !isPlaceholder(site.doordashUrl);
 <header class="site-header sticky top-0 z-50" data-tone={tone}>
   <!-- Status bar: open/closed, phone, DoorDash -->
   <div class="bg-burgundy text-cream">
-    <div class="container-x flex h-10 items-center justify-between gap-3 text-[0.8rem]">
+    <div class="container-x max-w-[80rem] flex h-10 items-center justify-between gap-3 text-[0.8rem]">
       <p class="flex min-w-0 items-center gap-2" data-open-status aria-live="polite">
         <span class="status-dot h-2 w-2 flex-none rounded-full bg-cream/50" aria-hidden="true"></span>
         <span class="truncate font-medium" data-open-text>Open 7 days a week</span>
@@ -46,7 +46,7 @@ const hasDoorDash = !isPlaceholder(site.doordashUrl);
 
   <!-- Main navigation -->
   <div class="navbar border-b">
-    <div class="container-x flex h-[4.5rem] items-center justify-between gap-4">
+    <div class="container-x max-w-[80rem] flex h-[4.5rem] items-center justify-between gap-4">
       <a href="/" class="brand flex flex-none items-center gap-2.5" aria-label={`${site.name}, home`}>
         <Icon name="crown" class="brand-crown h-7 w-7 flex-none" />
         <span>
@@ -58,7 +58,7 @@ const hasDoorDash = !isPlaceholder(site.doordashUrl);
       </a>
 
       <nav aria-label="Main" class="hidden xl:block">
-        <ul class="flex items-center gap-6 text-[0.875rem]">
+        <ul class="flex items-center gap-4.5 text-[0.875rem]">
           {nav.map((item) => (
             <li>
               <a
