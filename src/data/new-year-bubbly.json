@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "name": "Tommaso Gambino",
+      "note": "Sparkling Wine",
+      "price": "$7.99",
+      "image": "tommaso.jpg",
+      "alt": "Tommaso Gambino Sparkling Wine"
+    },
+    {
+      "name": "Veuve du Vernay",
+      "note": "Brut · 750 ml",
+      "price": "$12.99",
+      "image": "veuve-du-vernay.jpg",
+      "alt": "Veuve du Vernay Brut"
+    },
+    {
+      "name": "Martini Asti",
+      "note": "Sweet sparkling · 750 ml",
+      "price": "$14.99",
+      "image": "martini-asti.jpg",
+      "alt": "Martini Asti sparkling wine, 750 ml"
+    },
+    {
+      "name": "Martini & Rossi Rosé",
+      "note": "Extra Dry sparkling · 750 ml",
+      "price": "$14.99",
+      "image": "martini-rose.jpg",
+      "alt": "Martini & Rossi Rosé Extra Dry"
+    },
+    {
+      "name": "Korbel",
+      "note": "California Champagne · Brut or Brut Rosé",
+      "price": "$14.99",
+      "image": "korbel.jpg",
+      "alt": "Korbel California Champagne, Brut and Brut Rosé"
+    },
+    {
+      "name": "Banshee Ten of Cups",
+      "note": "California Brut",
+      "price": "$14.99",
+      "image": "banshee.jpg",
+      "alt": "Banshee Ten of Cups Brut"
+    },
+    {
+      "name": "Freixenet Cordon Negro",
+      "note": "Cava · Brut or Extra Dry",
+      "price": "$15.99",
+      "image": "freixenet.jpg",
+      "alt": "Freixenet Cordon Negro Cava, Brut and Extra Dry"
+    },
+    {
+      "name": "La Marca",
+      "note": "Prosecco · Classic or Demi Sec",
+      "price": "$18.99",
+      "image": "la-marca.jpg",
+      "alt": "La Marca Prosecco Demi Sec and La Marca Prosecco"
+    },
+    {
+      "name": "Mumm",
+      "note": "Sparkling Brut Prestige",
+      "price": "$19.99",
+      "image": "mumm.jpg",
+      "alt": "Mumm Sparkling Brut Prestige"
+    },
+    {
+      "name": "Mumm Rosé",
+      "note": "Sparkling Brut Rosé",
+      "price": "$21.99",
+      "image": "mumm-rose.jpg",
+      "alt": "Mumm Sparkling Brut Rosé"
+    },
+    {
+      "name": "Martini Asti Magnum",
+      "note": "Sweet sparkling · 1.5 L",
+      "price": "$24.99",
+      "image": "martini-asti-magnum.jpg",
+      "alt": "Martini Asti sparkling wine, 1.5 liter magnum"
+    },
+    {
+      "name": "Moët & Chandon",
+      "note": "Impérial Brut Champagne · 750 ml",
+      "price": "$57.99",
+      "image": "moet.jpg",
+      "alt": "Moët & Chandon Impérial Brut Champagne"
+    },
+    {
+      "name": "Veuve Clicquot Brut",
+      "note": "Champagne · Gift box",
+      "price": "$69.99",
+      "image": "veuve-clicquot-brut.jpg",
+      "alt": "Veuve Clicquot Brut Champagne in its yellow gift box"
+    },
+    {
+      "name": "Veuve Clicquot Rosé",
+      "note": "Champagne · Gift box",
+      "price": "$79.99",
+      "image": "veuve-clicquot-rose.jpg",
+      "alt": "Veuve Clicquot Rosé Champagne in its pink gift box"
+    },
+    {
+      "name": "Lillet",
+      "note": "Apéritif · Rosé or Blanc. Mix it with your bubbly.",
+      "price": "$22.99",
+      "image": "lillet.jpg",
+      "alt": "Lillet apéritif, Rosé and Blanc"
+    }
+  ]
+}

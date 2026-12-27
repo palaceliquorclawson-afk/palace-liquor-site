@@ -1,4 +1,5 @@
 export const nav = [
+  { label: "New Year's", href: '/new-years-bubbly/' },
   { label: 'Wine', href: '/wine/' },
   { label: 'Craft Beer', href: '/craft-beer/' },
   { label: 'Allocated Bourbon', href: '/allocated-bourbon/' },
